@@ -1,0 +1,23 @@
+{
+  "name": "rico-supply-the-ring-remotion",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Remotion recreation of the 'Rico Supply — The Ring' motion loop",
+  "scripts": {
+    "dev": "remotion studio",
+    "render": "remotion render TheRing out/the-ring.mp4",
+    "still": "remotion still TheRing out/poster.png --frame=13",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "typescript": "5.6.3"
+  }
+}
